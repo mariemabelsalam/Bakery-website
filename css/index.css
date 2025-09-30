@@ -1,0 +1,169 @@
+:root {
+  --main-color: #8e7754;
+  --main-transation: all 0.8s;
+  --border: 2px solid;
+}
+
+body {
+  font-family: "Alegreya Sans", sans-serif;
+}
+
+.fs-18 {
+  font-size: 1.125rem;
+}
+
+.fs-13 {
+  font-size: 0.8125rem;
+}
+.fs-17 {
+  font-size: 1.0625rem;
+}
+.text-paragraph-color {
+  color: rgb(104, 104, 104);
+}
+.text-main-color {
+  color: rgb(48, 48, 48);
+}
+.fw-400 {
+  font-weight: 400;
+}
+.bg-sections {
+  background-color: #f8f8f8;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Alegreya", serif;
+}
+h1 {
+  font-size: 4.75rem;
+}
+
+header {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(../images/drew-coffman.jpg);
+  background-position: center center;
+
+  background-size: cover;
+}
+header nav img {
+  width: 150px;
+}
+header .content .buttons .learn {
+  background-color: var(--main-color);
+  border: var(--border) transparent;
+  transition: var(--main-transation);
+}
+
+header .content .buttons .learn:hover {
+  background-color: transparent;
+  border: var(--border) white;
+}
+header .content .buttons .contact {
+  background-color: transparent;
+  border: var(--border) white;
+  transition: var(--main-transation);
+}
+header .content .buttons .contact:hover {
+  background-color: var(--main-color);
+  border: var(--border) transparent;
+}
+header .dot {
+  width: 36px;
+  height: 55px;
+  border: var(--border);
+  top: 78%;
+}
+header .dot .circle {
+  width: 10px;
+  height: 10px;
+  background-color: white;
+  position: absolute;
+  opacity: 1;
+  animation: transparentdot 2s linear infinite;
+}
+
+.section-one .image img {
+  width: 95%;
+}
+
+main .section-one .content li span,
+main .section-four .content li span {
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+main .section-one .content li span i {
+  color: var(--main-color);
+}
+main .section-four .content li span {
+  background-color: var(--main-color);
+}
+main .section-five {
+  background-color: #403d38;
+}
+main .section-five p {
+  line-height: 30px;
+}
+
+main .section-five ul li.take-border {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+main .section-five .bg-map {
+  background: url(../images/contact-details-map.png);
+  opacity: 0.1;
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+footer {
+  background-color: #353330;
+}
+
+footer span {
+  width: 40px;
+  height: 40px;
+  background-color: rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: var(--main-transation);
+}
+footer .bg-light-blue:hover {
+  background-color: #3b5998;
+}
+
+footer .bg-light-red:hover {
+  background-color: #e96439;
+}
+footer .bg-light-info:hover {
+  background-color: #00aced;
+}
+
+@keyframes transparentdot {
+  0% {
+    top: 10px;
+    opacity: 0.8;
+  }
+  35% {
+    top: 30px;
+    opacity: 0.6;
+  }
+  100% {
+    top: 10px;
+    opacity: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  header .dot {
+    top: 82%;
+  }
+  header nav .navbar-collapse{
+    background-color: white;
+  }
+  header nav .navbar-collapse .navbar-nav .nav-item a {
+    color: black !important;
+  }
+}
